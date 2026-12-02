@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Список задач</title>
+  </head>
+  <body>
+    <main class="app">
+      <h1>📋 Список задач</h1>
+
+      <form id="add-form" class="add-form">
+        <input
+          id="new-task"
+          type="text"
+          placeholder="Что нужно сделать?"
+          maxlength="500"
+          autocomplete="off"
+          autofocus
+        />
+        <div class="add-form-row">
+          <select id="new-priority" aria-label="Приоритет">
+            <option value="Low">🟢 Низкий</option>
+            <option value="Medium" selected>🟡 Средний</option>
+            <option value="High">🔴 Высокий</option>
+          </select>
+          <input id="new-due-date" type="date" aria-label="Дедлайн" />
+          <button type="submit">Добавить</button>
+        </div>
+      </form>
+
+      <p id="status" class="status" hidden></p>
+
+      <ul id="todo-list" class="todo-list"></ul>
+
+      <p id="empty-state" class="empty-state" hidden>
+        Задач пока нет — добавьте первую!
+      </p>
+
+      <footer class="footer">
+        <span id="counter"></span>
+        <button id="clear-completed" class="clear-completed" type="button" hidden>
+          Удалить выполненные
+        </button>
+      </footer>
+    </main>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

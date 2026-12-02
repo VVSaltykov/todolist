@@ -1,0 +1,8 @@
+db/data/
+db/pgsql/
+db/pgsql.zip
+db/pg.log
+node_modules/
+client/node_modules/
+server/bin/
+server/obj/

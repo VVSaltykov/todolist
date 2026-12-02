@@ -1,0 +1,9 @@
+{
+  "name": "todo-app",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Список задач: ASP.NET Core (C#) + TypeScript + PostgreSQL",
+  "scripts": {
+    "dev": "node scripts/dev.mjs"
+  }
+}
